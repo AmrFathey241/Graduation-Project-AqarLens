@@ -1,0 +1,629 @@
+/* ==========================================================================
+   Aqar Lens — shared foundation
+   Palette and type live here so later pages (Explore, Register) can reuse them.
+   ========================================================================== */
+
+:root {
+  --navy: #102542;
+  --navy-mid: #2d3f57;
+  --navy-light: #405165;
+  --gold: #b88f3d;
+  --gold-hover: #a67c33;
+  --gold-ink: #7a5c1e;
+  --cream: #f8f1e7;
+  --card: #fff9ef;
+  --white: #ffffff;
+  --ink: #102542;
+  --muted: #c5ced6;
+  --label: #4e5d6c;
+  --line: #e5d9c8;
+  --error: #8d2f28;
+  --shadow: 0 22px 50px rgba(16, 37, 66, 0.12);
+  --radius: 18px;
+  --font: Inter, "Segoe UI", system-ui, sans-serif;
+  --focus: 0 0 0 3px rgba(184, 143, 61, 0.35);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+
+a {
+  color: var(--gold-ink);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+/* ==========================================================================
+   Split layout — brand ~55%, form ~45%
+   ========================================================================== */
+
+/* ==========================================================================
+   Split layout
+   ========================================================================== */
+
+.split {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ==========================================================================
+     Brand panel
+     ========================================================================== */
+
+.brand {
+  position: relative;
+  flex: 0 0 55%;
+  display: flex;
+  flex-direction: column;
+  padding: 2.75rem 4.25rem 0;
+  overflow: hidden;
+  color: var(--white);
+  background: var(--navy);
+}
+
+/* ==========================================================================
+     Brand logo
+     ========================================================================== */
+
+.brand__logo {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+}
+
+.brand__logo-img {
+  width: 6rem;
+  max-width: 100%;
+  height: auto;
+}
+
+.brand__logo-text {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--white);
+}
+
+/* ==========================================================================
+     Decorative background element
+     ========================================================================== */
+
+.brand__circle {
+  position: absolute;
+  top: 3rem;
+  right: 3rem;
+  width: 14rem;
+  height: 14rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+/* ==========================================================================
+     Main heading and description
+     ========================================================================== */
+
+.brand__copy {
+  position: relative;
+  z-index: 1;
+  max-width: 34rem;
+  margin-top: 3.5rem;
+}
+
+.brand__copy h1 {
+  font-size: clamp(2.35rem, 3.6vw, 3.55rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+
+.brand__copy p {
+  max-width: 32rem;
+  margin-top: 1.15rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+/* ==========================================================================
+     Decorative building illustration
+     ========================================================================== */
+
+.brand__chart {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+
+  height: 25rem;
+  margin-top: auto;
+  margin-left: -2rem;
+  margin-right: -2rem;
+}
+
+.brand__chart .bar {
+  flex: 1;
+  min-width: 0;
+  background: var(--navy-light);
+}
+
+/* Left building */
+.bar--outer-left {
+  height: 35%;
+}
+
+.bar--left {
+  height: 55%;
+}
+
+/* Middle gold building */
+.brand__chart .bar--mid {
+  position: relative;
+  height: 100%;
+  background: var(--gold);
+  overflow: hidden;
+}
+
+/* Right buildings */
+.bar--right {
+  height: 55%;
+}
+
+.bar--outer-right {
+  height: 35%;
+}
+
+/* ==========================================================================
+     Building windows
+     ========================================================================== */
+
+.bar--mid::before {
+  content: "";
+  position: absolute;
+  top: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: calc(100% - 2rem);
+  max-width: 5.6rem;
+  height: 9.2rem; /* taller box = more vertical space between rows */
+
+  background:
+    linear-gradient(var(--navy-light), var(--navy-light)) left top / 34% 22%
+      no-repeat,
+    linear-gradient(var(--navy-light), var(--navy-light)) right top / 34% 22%
+      no-repeat,
+    linear-gradient(var(--navy-light), var(--navy-light)) left center / 34% 22%
+      no-repeat,
+    linear-gradient(var(--navy-light), var(--navy-light)) right center / 34% 22%
+      no-repeat,
+    linear-gradient(var(--navy-light), var(--navy-light)) left bottom / 34% 22%
+      no-repeat,
+    linear-gradient(var(--navy-light), var(--navy-light)) right bottom / 34% 22%
+      no-repeat;
+}
+/* ==========================================================================
+     Statistics
+     ========================================================================== */
+
+.brand__stats {
+  position: absolute;
+  z-index: 2;
+  bottom: 2rem;
+  left: 4.25rem;
+
+  display: flex;
+  gap: 1rem;
+}
+
+.brand__stat {
+  display: flex;
+  flex-direction: column;
+  min-width: 8rem;
+  padding: 0.8rem 1.2rem;
+
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+}
+
+.brand__stat strong {
+  color: var(--gold);
+  font-size: 1.65rem;
+  font-weight: 700;
+}
+
+.brand__stat span {
+  color: var(--white);
+  font-size: 0.9rem;
+} /* ==========================================================================
+   Login card
+   ========================================================================== */
+
+.card {
+  width: min(100%, 26.5rem);
+  padding: 2.4rem 2.2rem 1.8rem;
+  background: var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.filters {
+  position: absolute;
+}
+
+.card__logo {
+  display: block;
+  width: 11.5rem;
+  height: auto;
+  margin: 0 auto 1.15rem;
+}
+
+.card__intro h2 {
+  font-size: 1.85rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--navy);
+}
+
+.card__intro p {
+  margin-top: 0.4rem;
+  color: var(--label);
+}
+
+.card form {
+  margin-top: 1.7rem;
+}
+
+.field + .field {
+  margin-top: 1rem;
+}
+
+.field label,
+.check label {
+  display: inline-block;
+  margin-bottom: 0.4rem;
+  color: var(--navy);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.field input {
+  width: 100%;
+  padding: 0.85rem 0.95rem;
+  color: var(--navy);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  outline: none;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.field input::placeholder {
+  color: #9aa6b2;
+}
+
+.field input:focus {
+  border-color: var(--gold);
+  box-shadow: var(--focus);
+}
+
+.field input[aria-invalid="true"] {
+  border-color: var(--error);
+}
+
+.field input[aria-invalid="true"]:focus {
+  box-shadow: 0 0 0 3px rgba(141, 47, 40, 0.18);
+}
+
+.field__control {
+  position: relative;
+}
+
+.field__control input {
+  padding-right: 3rem;
+}
+
+.field__toggle {
+  position: absolute;
+  top: 50%;
+  right: 0.35rem;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  color: var(--navy-mid);
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.field__toggle svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.field__toggle .icon-hide {
+  display: none;
+}
+
+.field__toggle[aria-pressed="true"] .icon-show {
+  display: none;
+}
+
+.field__toggle[aria-pressed="true"] .icon-hide {
+  display: block;
+}
+
+.field__toggle:hover {
+  color: var(--navy);
+  background: rgba(16, 37, 66, 0.05);
+}
+
+.field__toggle:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+.field__error {
+  min-height: 1.15rem;
+  margin-top: 0.3rem;
+  color: var(--error);
+  font-size: 0.82rem;
+}
+
+.form__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 0.35rem 0 1.25rem;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.check label {
+  margin: 0;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.check input {
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: var(--gold);
+  cursor: pointer;
+}
+
+.check input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.text-link {
+  color: var(--gold-ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.text-link:hover {
+  color: var(--gold-hover);
+  text-decoration: underline;
+}
+
+.text-link:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.btn {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  color: var(--navy);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  background: var(--gold);
+  border: 0;
+  border-radius: 11px;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.btn:hover {
+  background: var(--gold-hover);
+}
+
+.btn:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.card__footer {
+  margin-top: 1.35rem;
+  color: var(--label);
+  font-size: 0.94rem;
+  text-align: center;
+}
+
+.card__footer .text-link {
+  margin-left: 0.2rem;
+}
+
+.logo:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+/* ==========================================================================
+   Small screens — brand on top, form below
+   ========================================================================== */
+
+@media (max-width: 767px) {
+  .split {
+    flex-direction: column;
+  }
+
+  .brand,
+/* ==========================================================================
+   Authentication panel
+   ========================================================================== */
+
+   .auth {
+    flex: 1 1 45%;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2.5rem 1.75rem;
+
+    background:
+      radial-gradient(
+        ellipse 70% 50% at 50% 0%,
+        rgba(184, 143, 61, 0.08),
+        transparent 60%
+      ),
+      var(--cream);
+  }
+
+  .brand {
+    gap: 1.35rem;
+    min-height: 0;
+    padding: 1.4rem 1.25rem 1.5rem;
+  }
+
+  .logo img {
+    width: min(11.5rem, 62%);
+  }
+
+  .brand__copy {
+    margin-top: 0.25rem;
+  }
+
+  .brand__copy h1 {
+    font-size: clamp(1.7rem, 7.2vw, 2.15rem);
+  }
+
+  .brand__copy p {
+    margin-top: 0.7rem;
+    font-size: 0.95rem;
+  }
+
+  .stats {
+    gap: 1.25rem;
+    margin-top: 0.35rem;
+  }
+
+  .stats__value {
+    font-size: 1.45rem;
+  }
+
+  .auth {
+    padding: 1.25rem 1rem 2rem;
+  }
+
+  .card {
+    width: min(100%, 26.5rem);
+    margin: auto;
+    padding: 2.4rem 2.2rem 1.8rem;
+    background: var(--card);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  .form__meta {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .field input {
+    transition: none;
+  }
+}
+/* Hide the browser's built-in password reveal icon —
+   we render our own toggle (.field__toggle) instead */
+.field__control input::-ms-reveal,
+.field__control input::-ms-clear,
+.field__control input::-webkit-password-reveal,
+.field__control input::-webkit-credentials-button {
+  display: none;
+}
+
+/* FIX: Center login card independently from brand panel */
+
+.split {
+  display: flex !important;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.split > .brand {
+  flex: 0 0 55% !important;
+}
+
+.split > .auth {
+  flex: 0 0 45% !important;
+  min-width: 0;
+
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+
+  padding: 2.5rem !important;
+  background-color: var(--cream);
+}
+
+.split > .auth > .card {
+  width: 100%;
+  max-width: 26.5rem;
+  margin: 0 auto !important;
+}

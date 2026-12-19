@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aqar Lens — Client Profile</title>
+    <link rel="stylesheet" href="../Main_Page/main.css" />
+    <link rel="stylesheet" href="profile.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <!-- ================= Sidebar ================= -->
+      <aside class="sidebar">
+        <div class="brand__logo">
+          <img
+            src="../Assets/edf785b5-62d5-4a63-a363-3aa6c59b7165.png"
+            alt="Aqar Lens logo"
+            class="brand__logo-img"
+          />
+          <span class="brand__logo-text">Aqar<span>Lens</span></span>
+        </div>
+
+        <nav class="sidebar__nav" aria-label="Main navigation">
+          <a class="nav-link" href="../Main_Page/main_page.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M4 20V10l8-6 8 6v10h-6v-6h-4v6H4z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>Explore Projects</span>
+          </a>
+          <a class="nav-link" href="../Main_Page/main_page.html#ai-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect
+                x="4"
+                y="7"
+                width="16"
+                height="12"
+                rx="3"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+              />
+              <circle cx="9.5" cy="13" r="1.6" fill="currentColor" />
+              <circle cx="14.5" cy="13" r="1.6" fill="currentColor" />
+              <path
+                d="M12 7V3.5M8 3.5h8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>AI Assistant</span>
+          </a>
+          <a class="nav-link" href="../Main_Page/main_page.html#featured">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M7 4v16M7 8h4M7 14h4M4 4h10v4M4 16h10v4M17 20V10l3 3 3-3v10h-6z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>Compare Projects</span>
+          </a>
+          <a class="nav-link" href="../Product_details_Page/broker.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M3 5h18v11H8l-5 4V5z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M8 9h8"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>Contact Broker</span>
+          </a>
+          <a class="nav-link" href="../Product_details_Page/sell.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M5 9h14v4a7 7 0 0 1-7 7 7 7 0 0 1-7-7V9zM7 9V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M12 12v3m0-3-1.5-1.5M12 12l1.5-1.5"
+                stroke="currentColor"
+                stroke-width="1.4"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>Sell a Property</span>
+          </a>
+          <a class="nav-link" href="../Product_details_Page/listings.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M4 6h16M4 12h16M4 18h10"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>My Listings</span>
+          </a>
+          <a class="nav-link" href="../Product_details_Page/favorites.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 20s-7.5-4.7-9.3-9A5.2 5.2 0 0 1 12 6.5 5.2 5.2 0 0 1 21.3 11c-1.8 4.3-9.3 9-9.3 9z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>Favorites</span>
+          </a>
+          <a class="nav-link nav-link--active" href="profile.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle
+                cx="12"
+                cy="8"
+                r="3.8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+              />
+              <path
+                d="M4.5 20a7.5 7.5 0 0 1 15 0"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>Client Profile</span>
+          </a>
+        </nav>
+
+        <img
+          class="sidebar__logo"
+          src="../Assets/SideBarLogo (1).png"
+          alt="Aqar Lens"
+        />
+      </aside>
+
+      <!-- ================= Main ================= -->
+      <div class="content">
+        <header class="topbar">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../Main_Page/main_page.html">Explore Projects</a>
+            <span>/</span>
+            <span aria-current="page">Client Profile</span>
+          </nav>
+
+          <div class="topbar__actions">
+            <a
+              class="user"
+              href="profile.html"
+              id="topbar-user"
+              title="Omar Hassan"
+            >
+              <span class="user__avatar" id="topbar-avatar" aria-hidden="true"
+                >OH</span
+              >
+              <span class="user__name" id="topbar-name">Omar Hassan</span>
+            </a>
+          </div>
+        </header>
+
+        <!-- Profile Header Card -->
+        <section class="profile-hero" aria-label="Investor overview">
+          <div class="profile-hero__identity">
+            <div
+              class="profile-avatar-lg"
+              id="profile-avatar"
+              aria-hidden="true"
+            >
+              OH
+            </div>
+            <div>
+              <h1 id="profile-heading">Omar Hassan</h1>
+              <p class="profile-hero__meta">
+                <span id="profile-role">Private Investor</span> ·
+                <span id="profile-city">New Cairo, Egypt</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="profile-hero__actions">
+            <a class="btn btn--ghost" href="../Auth/forgot-password.html">
+              Reset Password
+            </a>
+            <button type="button" class="btn btn--navy" id="sign-out-btn">
+              Sign Out
+            </button>
+          </div>
+        </section>
+
+        <!-- Quick Stats -->
+        <section class="profile-kpis" aria-label="Account summary">
+          <article class="kpi-card">
+            <span class="kpi-card__label">Saved Favorites</span>
+            <strong class="kpi-card__value" id="kpi-favorites">0</strong>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-card__label">Target Budget</span>
+            <strong class="kpi-card__value" id="kpi-budget"
+              >8,000,000 EGP</strong
+            >
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-card__label">Investment Horizon</span>
+            <strong
+              class="kpi-card__value kpi-card__value--green"
+              id="kpi-horizon"
+              >5 Years</strong
+            >
+          </article>
+        </section>
+
+        <!-- Profile Forms Grid -->
+        <section class="profile-grid">
+          <!-- Personal & Contact Info -->
+          <article class="profile-card">
+            <h2>Personal Information</h2>
+            <p class="profile-card__sub">
+              Update your account details used on inquiries and broker requests.
+            </p>
+
+            <form class="profile-form" id="profile-form" novalidate>
+              <div class="form-row">
+                <label class="field">
+                  <span>Full name</span>
+                  <input
+                    type="text"
+                    id="full-name"
+                    name="fullName"
+                    value="Omar Hassan"
+                    required
+                  />
+                </label>
+
+                <label class="field">
+                  <span>Email address</span>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    value="omar.hassan@aqarlens.com"
+                    required
+                  />
+                </label>
+              </div>
+
+              <div class="form-row">
+                <label class="field">
+                  <span>Phone number</span>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    value="+20 100 234 5678"
+                  />
+                </label>
+
+                <label class="field">
+                  <span>Current city</span>
+                  <input
+                    type="text"
+                    id="city"
+                    name="city"
+                    value="New Cairo, Egypt"
+                  />
+                </label>
+              </div>
+
+              <div class="form-row">
+                <label class="field">
+                  <span>Target budget (EGP)</span>
+                  <input
+                    type="text"
+                    id="budget"
+                    name="budget"
+                    value="8,000,000 EGP"
+                  />
+                </label>
+
+                <label class="field">
+                  <span>Investment horizon</span>
+                  <select id="horizon" name="horizon">
+                    <option value="3 Years">3 Years (Short-term)</option>
+                    <option value="5 Years" selected>5 Years (Balanced)</option>
+                    <option value="8+ Years">8+ Years (Long-term)</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="profile-form__footer">
+                <button type="submit" class="btn btn--gold">
+                  Save Changes
+                </button>
+                <p
+                  class="profile-status"
+                  id="profile-status"
+                  role="status"
+                  aria-live="polite"
+                ></p>
+              </div>
+            </form>
+          </article>
+
+          <!-- Investment Preferences & Alerts -->
+          <aside class="profile-side">
+            <article class="profile-card">
+              <h2>Preferred Areas</h2>
+              <div class="chip-group" id="area-chips">
+                <button
+                  type="button"
+                  class="chip is-active"
+                  data-area="New Cairo"
+                >
+                  New Cairo
+                </button>
+                <button
+                  type="button"
+                  class="chip is-active"
+                  data-area="North Coast"
+                >
+                  North Coast
+                </button>
+                <button type="button" class="chip" data-area="New Capital">
+                  New Capital
+                </button>
+                <button type="button" class="chip" data-area="6th of October">
+                  6th of October
+                </button>
+              </div>
+            </article>
+
+            <article class="profile-card">
+              <h2>Notifications</h2>
+              <div class="toggle-list">
+                <label class="toggle-item">
+                  <span>ROI &amp; price drop alerts</span>
+                  <input type="checkbox" id="pref-roi" checked />
+                </label>
+                <label class="toggle-item">
+                  <span>New launch briefings</span>
+                  <input type="checkbox" id="pref-launches" checked />
+                </label>
+                <label class="toggle-item">
+                  <span>Broker follow-up messages</span>
+                  <input type="checkbox" id="pref-broker" />
+                </label>
+              </div>
+            </article>
+          </aside>
+        </section>
+      </div>
+    </div>
+
+    <script src="profile.js"></script>
+  </body>
+</html>

@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Log in to Aqar Lens, an Egyptian real-estate investment platform."
+    />
+    <title>Aqar Lens — Log in</title>
+    <link rel="stylesheet" href="Login_Page.css" />
+  </head>
+  <body>
+    <svg class="filters" width="0" height="0" aria-hidden="true">
+      <filter id="knockout-black" color-interpolation-filters="sRGB">
+        <feColorMatrix
+          type="matrix"
+          values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  7 7 7 0 -1.05"
+        />
+      </filter>
+    </svg>
+
+    <main class="split">
+      <!-- Brand panel -->
+      <aside class="brand">
+        <!-- Logo -->
+        <div class="brand__logo">
+          <img
+            src="../Assets/Gemini_Generated_Image_9487df61abca50b8.png"
+            alt="Aqar Lens"
+            class="brand__logo-img"
+          />
+          <span class="brand__logo-text">Aqar<span>Lens</span></span>
+        </div>
+
+        <!-- Decorative circle -->
+        <div class="brand__circle"></div>
+
+        <!-- Main text -->
+        <div class="brand__copy">
+          <h1>Invest in Egyptian real estate with clarity.</h1>
+
+          <p>
+            Market data, ROI forecasts and trusted brokers across New Cairo, the
+            North Coast and the New Capital.
+          </p>
+        </div>
+
+        <!-- Building illustration -->
+        <div class="brand__chart">
+          <div class="bar bar--outer-left"></div>
+          <div class="bar bar--left"></div>
+          <div class="bar bar--mid"></div>
+          <div class="bar bar--right"></div>
+          <div class="bar bar--outer-right"></div>
+
+          <!-- Statistics -->
+          <div class="brand__stats">
+            <span>12,400+ investors</span>
+            <span>480 projects</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Login panel -->
+      <section class="auth" aria-labelledby="login-title">
+        <div class="card">
+          <img
+            class="card__logo"
+            src="../Assets/Glossy AqarLens Real Estate Logo.png"
+            alt="Aqar Lens"
+          />
+          <header class="card__intro">
+            <h2 id="login-title">Welcome back</h2>
+            <p>Log in to continue to your workspace.</p>
+          </header>
+
+          <form id="login-form" novalidate>
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="**********@aqarlens.com"
+                autocomplete="email"
+                inputmode="email"
+                required
+                aria-describedby="email-error"
+              />
+              <p
+                class="field__error"
+                id="email-error"
+                role="alert"
+                aria-live="polite"
+              ></p>
+            </div>
+
+            <div class="field">
+              <label for="password">Password</label>
+              <div class="field__control">
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="••••••••"
+                  autocomplete="current-password"
+                  required
+                  aria-describedby="password-error"
+                />
+                <button
+                  type="button"
+                  class="field__toggle"
+                  id="toggle-password"
+                  aria-label="Show password"
+                  aria-pressed="false"
+                  aria-controls="password"
+                >
+                  <svg class="icon-show" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M2.2 12S5.6 5.8 12 5.8 21.8 12 21.8 12 18.4 18.2 12 18.2 2.2 12 2.2 12Z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="2.7"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    />
+                  </svg>
+                  <svg class="icon-hide" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M3.2 3.4 20.6 20.6"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M9.2 6.1A9.8 9.8 0 0 1 12 5.8c6.4 0 9.8 6.2 9.8 6.2a18 18 0 0 1-3.3 4.1"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M6.2 7.7C3.9 9.3 2.2 12 2.2 12S5.6 18.2 12 18.2c1.2 0 2.3-.2 3.3-.6"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M10.1 10.2a2.7 2.7 0 0 0 3.7 3.7"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <p
+                class="field__error"
+                id="password-error"
+                role="alert"
+                aria-live="polite"
+              ></p>
+            </div>
+
+            <div class="form__meta">
+              <div class="check">
+                <input type="checkbox" id="remember" name="remember" />
+                <label for="remember">Remember me</label>
+              </div>
+              <a class="text-link" href="../Auth/forgot-password.html">
+                Forgot password?
+              </a>
+            </div>
+
+            <button type="submit" class="btn">Log in</button>
+          </form>
+
+          <p class="card__footer">
+            New to Aqar Lens?
+            <a class="text-link" href="../Register_Page/register.html">
+              Create an account
+            </a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script src="Login_Page.js"></script>
+  </body>
+</html>

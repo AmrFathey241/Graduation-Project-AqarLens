@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Create your Aqar Lens account — Egypt's real-estate investment intelligence platform."
+    />
+    <title>Aqar Lens — Create your account</title>
+    <link rel="stylesheet" href="register.css" />
+  </head>
+
+  <body>
+    <main class="split">
+      <!-- Brand side panel -->
+      <aside class="brand" aria-label="Aqar Lens">
+        <div class="brand__logo">
+          <img
+            src="../Assets/edf785b5-62d5-4a63-a363-3aa6c59b7165.png"
+            alt="Aqar Lens logo"
+            class="brand__logo-img"
+          />
+        </div>
+
+        <h1 class="brand__tagline">
+          Join Egypt's investment intelligence platform.
+        </h1>
+
+        <!-- Decorative bar chart -->
+        <div class="brand__chart" aria-hidden="true">
+          <span class="bar bar--left"></span>
+          <span class="bar bar--mid"></span>
+          <span class="bar bar--right"></span>
+        </div>
+      </aside>
+
+      <!-- Registration form panel -->
+      <section class="auth" aria-labelledby="register-title">
+        <div class="card">
+          <header class="card__intro">
+            <h2 id="register-title">Create your account</h2>
+            <p>Start in under two minutes.</p>
+          </header>
+
+          <form id="register-form" novalidate>
+            <!-- First / Second name -->
+            <div class="row">
+              <div class="field">
+                <label for="first-name">First name</label>
+                <input
+                  type="text"
+                  id="first-name"
+                  name="firstName"
+                  placeholder="Omar"
+                  autocomplete="given-name"
+                  required
+                  aria-describedby="first-name-error"
+                />
+                <p
+                  class="field__error"
+                  id="first-name-error"
+                  role="alert"
+                  aria-live="polite"
+                ></p>
+              </div>
+
+              <div class="field">
+                <label for="second-name">Second name</label>
+                <input
+                  type="text"
+                  id="second-name"
+                  name="secondName"
+                  placeholder="Hassan"
+                  autocomplete="family-name"
+                  required
+                  aria-describedby="second-name-error"
+                />
+                <p
+                  class="field__error"
+                  id="second-name-error"
+                  role="alert"
+                  aria-live="polite"
+                ></p>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+20 100 234 5678"
+                autocomplete="tel"
+                inputmode="tel"
+                required
+                aria-describedby="phone-error"
+              />
+              <p
+                class="field__error"
+                id="phone-error"
+                role="alert"
+                aria-live="polite"
+              ></p>
+            </div>
+
+            <!-- Email -->
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="omar.hassan@email.com"
+                autocomplete="email"
+                inputmode="email"
+                required
+                aria-describedby="email-error"
+              />
+              <p
+                class="field__error"
+                id="email-error"
+                role="alert"
+                aria-live="polite"
+              ></p>
+            </div>
+
+            <!-- Password / Confirm -->
+            <div class="row">
+              <div class="field">
+                <label for="password">Password</label>
+                <div class="field__control">
+                  <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="••••••••"
+                    autocomplete="new-password"
+                    minlength="8"
+                    required
+                    aria-describedby="password-error"
+                  />
+                  <button
+                    type="button"
+                    class="field__toggle"
+                    data-toggle="password"
+                    aria-label="Show password"
+                    aria-pressed="false"
+                    aria-controls="password"
+                  >
+                    <svg
+                      class="icon-show"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M2.2 12S5.6 5.8 12 5.8 21.8 12 21.8 12 18.4 18.2 12 18.2 2.2 12 2.2 12Z"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linejoin="round"
+                      />
+                      <circle
+                        cx="12"
+                        cy="12"
+                        r="2.7"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                      />
+                    </svg>
+                    <svg
+                      class="icon-hide"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M3.2 3.4 20.6 20.6"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M9.2 6.1A9.8 9.8 0 0 1 12 5.8c6.4 0 9.8 6.2 9.8 6.2a18 18 0 0 1-3.3 4.1"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M6.2 7.7C3.9 9.3 2.2 12 2.2 12S5.6 18.2 12 18.2c1.2 0 2.3-.2 3.3-.6"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M10.1 10.2a2.7 2.7 0 0 0 3.7 3.7"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </button>
+                </div>
+                <p
+                  class="field__error"
+                  id="password-error"
+                  role="alert"
+                  aria-live="polite"
+                ></p>
+              </div>
+
+              <div class="field">
+                <label for="confirm-password">Confirm password</label>
+                <div class="field__control">
+                  <input
+                    type="password"
+                    id="confirm-password"
+                    name="confirmPassword"
+                    placeholder="••••••••"
+                    autocomplete="new-password"
+                    minlength="8"
+                    required
+                    aria-describedby="confirm-password-error"
+                  />
+                  <button
+                    type="button"
+                    class="field__toggle"
+                    data-toggle="confirm-password"
+                    aria-label="Show password"
+                    aria-pressed="false"
+                    aria-controls="confirm-password"
+                  >
+                    <svg
+                      class="icon-show"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M2.2 12S5.6 5.8 12 5.8 21.8 12 21.8 12 18.4 18.2 12 18.2 2.2 12 2.2 12Z"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linejoin="round"
+                      />
+                      <circle
+                        cx="12"
+                        cy="12"
+                        r="2.7"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                      />
+                    </svg>
+                    <svg
+                      class="icon-hide"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M3.2 3.4 20.6 20.6"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M9.2 6.1A9.8 9.8 0 0 1 12 5.8c6.4 0 9.8 6.2 9.8 6.2a18 18 0 0 1-3.3 4.1"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M6.2 7.7C3.9 9.3 2.2 12 2.2 12S5.6 18.2 12 18.2c1.2 0 2.3-.2 3.3-.6"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M10.1 10.2a2.7 2.7 0 0 0 3.7 3.7"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </button>
+                </div>
+                <p
+                  class="field__error"
+                  id="confirm-password-error"
+                  role="alert"
+                  aria-live="polite"
+                ></p>
+              </div>
+            </div>
+
+            <button type="submit" class="btn">Register</button>
+          </form>
+
+          <p class="card__footer">
+            Already have an account?
+            <a class="text-link" href="../Login_Page/Login_Page.html">Log in</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script src="register.js"></script>
+  </body>
+</html>

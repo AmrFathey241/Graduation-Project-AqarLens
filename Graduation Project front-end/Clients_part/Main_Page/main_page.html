@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aqar Lens — explore projects, ask the AI assistant and compare Egyptian real-estate investments."
+    />
+    <title>Aqar Lens — Dashboard</title>
+    <link rel="stylesheet" href="main.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <!-- ================= Sidebar ================= -->
+      <aside class="sidebar">
+        <div class="brand__logo">
+          <img
+            src="../Assets/edf785b5-62d5-4a63-a363-3aa6c59b7165.png"
+            alt="Aqar Lens logo"
+            class="brand__logo-img"
+          />
+        </div>
+        <nav class="sidebar__nav" aria-label="Main navigation">
+          <a
+            class="nav-link nav-link--active"
+            href="../Main_Page/main_page.html"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M4 20V10l8-6 8 6v10h-6v-6h-4v6H4z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>Explore Projects</span>
+          </a>
+          <a class="nav-link" href="#ai-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect
+                x="4"
+                y="7"
+                width="16"
+                height="12"
+                rx="3"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+              />
+              <circle cx="9.5" cy="13" r="1.6" fill="currentColor" />
+              <circle cx="14.5" cy="13" r="1.6" fill="currentColor" />
+              <path
+                d="M12 7V3.5M8 3.5h8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>AI Assistant</span>
+          </a>
+          <a class="nav-link" href="#featured">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M7 4v16M7 8h4M7 14h4M4 4h10v4M4 16h10v4M17 20V10l3 3 3-3v10h-6z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>Compare Projects</span>
+          </a>
+          <a class="nav-link" href="#">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M3 5h18v11H8l-5 4V5z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M8 9h8"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>Contact Broker</span>
+          </a>
+          <a class="nav-link" href="#">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M5 9h14v4a7 7 0 0 1-7 7 7 7 0 0 1-7-7V9zM7 9V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M12 12v3m0-3-1.5-1.5M12 12l1.5-1.5"
+                stroke="currentColor"
+                stroke-width="1.4"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>Sell a Property</span>
+          </a>
+          <a class="nav-link" href="#">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M4 6h16M4 12h16M4 18h10"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>My Listings</span>
+          </a>
+          <a class="nav-link" href="#">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 20s-7.5-4.7-9.3-9A5.2 5.2 0 0 1 12 6.5 5.2 5.2 0 0 1 21.3 11c-1.8 4.3-9.3 9-9.3 9z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>Favorites</span>
+          </a>
+          <a class="nav-link" href="../Client_Profile_Page/Profile.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle
+                cx="12"
+                cy="8"
+                r="3.8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+              />
+              <path
+                d="M4.5 20a7.5 7.5 0 0 1 15 0"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>Client Profile</span>
+          </a>
+        </nav>
+
+        <img
+          class="sidebar__logo"
+          src="../Assets/SideBarLogo (1).png"
+          alt="Aqar Lens"
+        />
+      </aside>
+
+      <!-- ================= Main ================= -->
+      <div class="content">
+        <!-- Top bar -->
+        <header class="topbar">
+          <div class="topbar__actions">
+            <div class="search">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle
+                  cx="10.5"
+                  cy="10.5"
+                  r="6.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                />
+                <path
+                  d="m15.5 15.5 4.5 4.5"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <input
+                type="search"
+                id="site-search"
+                placeholder="Search projects, developers or areas"
+                aria-label="Search projects, developers or areas"
+              />
+            </div>
+
+            <button type="button" class="btn btn--gold" id="sell-btn">
+              Sell a Property
+            </button>
+
+            <div class="user" title="Omar Hassan">
+              <a
+                class="user__avatar user__avatar--btn"
+                id="profile-btn"
+                href="../Client_Profile_Page/Profile.html"
+                aria-label="Open client profile"
+              >
+                OH
+              </a>
+              <span class="user__name">Omar Hassan</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- Hero row: AI assistant + filters -->
+        <section class="hero-row" aria-label="AI assistant and filters">
+          <!-- AI card -->
+          <article class="ai-card" id="ai-card">
+            <div class="ai-card__text">
+              <h2>AI Investment Assistant</h2>
+              <p>Ask anything about ROI, areas and delivery risk.</p>
+
+              <div class="ai-card__suggested">
+                <span class="ai-card__suggested-label">Suggested:</span>
+                <button
+                  type="button"
+                  class="chip chip--suggested"
+                  data-prompt="Compare Mivida vs Palm Hills New Cairo"
+                >
+                  Compare Mivida vs Palm Hills New Cairo
+                </button>
+              </div>
+
+              <form class="ai-card__form" id="ask-form">
+                <input
+                  type="text"
+                  id="ask-input"
+                  placeholder="Best projects in New Cairo under 8M EGP with 12%+ ROI?"
+                  aria-label="Ask the AI investment assistant"
+                />
+                <button type="submit" class="btn btn--gold btn--ask">
+                  Ask AI
+                </button>
+              </form>
+              <p
+                class="ai-card__reply"
+                id="ai-reply"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </div>
+
+            <img
+              class="ai-card__robot"
+              src="../Assets/0f1a74e5.png"
+              alt="Aqar Lens AI investment assistant"
+            />
+          </article>
+
+          <!-- Filters card -->
+          <article class="filters-card" aria-label="Project filters">
+            <h2 class="filters-card__title">Filters</h2>
+            <div class="filters-grid">
+              <label class="filter">
+                <span class="filter__label">Location</span>
+                <select id="f-location">
+                  <option>New Cairo</option>
+                  <option>North Coast</option>
+                  <option>New Capital</option>
+                  <option>Sheikh Zayed</option>
+                </select>
+              </label>
+
+              <label class="filter">
+                <span class="filter__label">Price</span>
+                <select id="f-price">
+                  <option>3M - 10M EGP</option>
+                  <option>Under 3M EGP</option>
+                  <option>10M - 20M EGP</option>
+                  <option>20M+ EGP</option>
+                </select>
+              </label>
+
+              <label class="filter">
+                <span class="filter__label">Type</span>
+                <select id="f-type">
+                  <option>Apartment</option>
+                  <option>Chalet</option>
+                  <option>Villa</option>
+                  <option>Townhouse</option>
+                </select>
+              </label>
+
+              <label class="filter">
+                <span class="filter__label">Beds</span>
+                <select id="f-beds">
+                  <option>3+</option>
+                  <option>1+</option>
+                  <option>2+</option>
+                  <option>4+</option>
+                </select>
+              </label>
+
+              <label class="filter">
+                <span class="filter__label">Delivery</span>
+                <select id="f-delivery">
+                  <option>2028</option>
+                  <option>2027</option>
+                  <option>2029</option>
+                  <option>Ready to move</option>
+                </select>
+              </label>
+
+              <label class="filter">
+                <span class="filter__label">ROI</span>
+                <select id="f-roi">
+                  <option>10%+</option>
+                  <option>12%+</option>
+                  <option>8%+</option>
+                  <option>15%+</option>
+                </select>
+              </label>
+            </div>
+
+            <button type="button" class="btn btn--navy" id="apply-filters">
+              Apply Filters
+            </button>
+          </article>
+        </section>
+
+        <!-- Featured projects -->
+        <section
+          class="projects"
+          id="featured"
+          aria-labelledby="featured-title"
+        >
+          <div class="projects__head">
+            <h2 id="featured-title">Featured Projects</h2>
+            <span class="projects__count" id="projects-count"></span>
+          </div>
+
+          <div class="projects-grid" id="projects-grid">
+            <!-- Card 1 -->
+            <article
+              class="project-card"
+              data-name="Mivida Residences"
+              data-area="New Cairo"
+            >
+              <div class="project-card__media media--mivida">
+                <span class="badge badge--roi">ROI 13.5%</span>
+              </div>
+              <div class="project-card__body">
+                <h3>Mivida Residences</h3>
+                <p class="project-card__dev">Emaar Misr · New Cairo</p>
+                <p class="project-card__price">From 7,800,000 EGP</p>
+                <p class="project-card__meta">3 Beds · Delivery 2028</p>
+                <div class="project-card__actions">
+                  <a
+                    class="btn btn--navy btn--small"
+                    href="../Product_details_Page/Product_details_Page.HTML?project=mivida-residences"
+                    data-project="mivida-residences"
+                  >
+                    View Details
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn--ghost btn--small"
+                    data-compare="Mivida Residences"
+                  >
+                    Compare
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article
+              class="project-card"
+              data-name="Palm Hills New Cairo"
+              data-area="New Cairo"
+            >
+              <div class="project-card__media media--palmhills">
+                <span class="badge badge--roi">ROI 12.8%</span>
+              </div>
+              <div class="project-card__body">
+                <h3>Palm Hills New Cairo</h3>
+                <p class="project-card__dev">Palm Hills · New Cairo</p>
+                <p class="project-card__price">From 6,400,000 EGP</p>
+                <p class="project-card__meta">2 Beds · Delivery 2027</p>
+                <div class="project-card__actions">
+                  <a
+                    class="btn btn--navy btn--small"
+                    href="../Product_details_Page/Product_details_Page.HTML?project=palm-hills-new-cairo"
+                    data-project="palm-hills-new-cairo"
+                  >
+                    View Details
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn--ghost btn--small"
+                    data-compare="Palm Hills New Cairo"
+                  >
+                    Compare
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article
+              class="project-card"
+              data-name="Hyde Park North Coast"
+              data-area="North Coast"
+            >
+              <div class="project-card__media media--hydepark">
+                <span class="badge badge--roi">ROI 15.2%</span>
+              </div>
+              <div class="project-card__body">
+                <h3>Hyde Park North Coast</h3>
+                <p class="project-card__dev">Hyde Park · Sidi Abdel Rahman</p>
+                <p class="project-card__price">From 9,200,000 EGP</p>
+                <p class="project-card__meta">Chalet · Delivery 2029</p>
+                <div class="project-card__actions">
+                  <a
+                    class="btn btn--navy btn--small"
+                    href="../Product_details_Page/Product_details_Page.HTML?project=hyde-park-north-coast"
+                    data-project="hyde-park-north-coast"
+                  >
+                    View Details
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn--ghost btn--small"
+                    data-compare="Hyde Park North Coast"
+                  >
+                    Compare
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="projects__empty" id="projects-empty" hidden>
+            No projects match your search. Try a different keyword.
+          </p>
+        </section>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
