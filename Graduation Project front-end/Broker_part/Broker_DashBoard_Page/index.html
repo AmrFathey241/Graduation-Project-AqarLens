@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AqarLens - Dashboard</title>
+  <link rel="stylesheet" href="../Assets/common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div>
+        <a href="../Broker_DashBoard_Page/index.html" class="logo-box">
+          <img src="../Assets/logo.jpg" alt="AqarLens" class="logo-img">
+        </a>
+        <nav class="nav-menu">
+          <a href="../Broker_DashBoard_Page/index.html" class="nav-link active">Dashboard</a>
+          <a href="../Clients_requests_Page/index.html" class="nav-link">Clients' Requests</a>
+          <a href="../CLient_Chat_Page/index.html" class="nav-link">Clients' Chat</a>
+          <a href="../Borker_Listings_Page/index.html" class="nav-link">Listings</a>
+          <a href="../Commissions_Page/index.html" class="nav-link">Commissions</a>
+        </nav>
+      </div>
+      <div class="sidebar-bottom">
+        <img src="../Assets/skyline.png" alt="Smarter Decisions. Greater Returns." class="skyline-img">
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <h1 class="page-title">Welcome, <span id="welcomeName">Amr</span></h1>
+      <p id="pageError" class="page-error hidden"></p>
+
+      <section class="stats-grid">
+        <div class="stat-card">
+          <p class="stat-label">Total Clients</p>
+          <p class="stat-value" id="totalClients">0</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Active Leads</p>
+          <p class="stat-value" id="activeLeads">0</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Total Listings</p>
+          <p class="stat-value" id="totalListings">0</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Closed Deals</p>
+          <p class="stat-value" id="closedDeals">0</p>
+        </div>
+        <div class="stat-card highlight">
+          <p class="stat-label">Monthly Earnings</p>
+          <p class="stat-value" id="monthlyEarnings">0 EGP</p>
+        </div>
+      </section>
+
+      <section class="middle-grid">
+        <div class="card">
+          <h2 class="card-title">Performance (closed deals per month)</h2>
+          <div class="chart-bars" id="barChart"></div>
+        </div>
+
+        <div class="card actions-card">
+          <h2 class="card-title">Quick Actions</h2>
+          <div class="actions-list">
+            <button type="button" class="btn btn-navy action-full" id="btnAddListing">Add New Listing</button>
+            <a href="../Clients_requests_Page/index.html" class="btn btn-gold action-full">Review Requests</a>
+            <a href="../CLient_Chat_Page/index.html" class="btn btn-outline action-full">Open Chats</a>
+            <button type="button" class="btn btn-outline action-full" id="btnExportReport">Export Report</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="bottom-grid">
+        <div class="card">
+          <h2 class="card-title">Recent Client Requests</h2>
+          <ul class="simple-list requests-list" id="recentRequests"></ul>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">Recent Activities</h2>
+          <ul class="simple-list activities-list" id="recentActivities"></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-overlay hidden" id="listingModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2>Add New Listing</h2>
+        <button type="button" class="close-btn" id="closeModal">&times;</button>
+      </div>
+      <form id="listingForm" novalidate>
+        <p id="formGeneralError" class="page-error hidden"></p>
+        <div class="form-group">
+          <label for="listingProperty">Property</label>
+          <input type="text" id="listingProperty" class="input" maxlength="80" placeholder="e.g. Mivida 3BR Apartment" required>
+          <small class="error-msg" id="errProperty"></small>
+        </div>
+        <div class="form-group">
+          <label for="listingLocation">Location</label>
+          <input type="text" id="listingLocation" class="input" maxlength="60" placeholder="e.g. New Cairo" required>
+          <small class="error-msg" id="errLocation"></small>
+        </div>
+        <div class="form-group">
+          <label for="listingType">Type</label>
+          <select id="listingType" class="select" required>
+            <option value="Apartment">Apartment</option>
+            <option value="Villa">Villa</option>
+            <option value="Chalet">Chalet</option>
+            <option value="Office">Office</option>
+          </select>
+          <small class="error-msg" id="errType"></small>
+        </div>
+        <div class="form-group">
+          <label for="listingOwner">Owner</label>
+          <input type="text" id="listingOwner" class="input" maxlength="60" placeholder="e.g. Mona Adel" required>
+          <small class="error-msg" id="errOwner"></small>
+        </div>
+        <div class="form-group">
+          <label for="listingPrice">Price (EGP)</label>
+          <input type="number" id="listingPrice" class="input" min="10000" max="1000000000" step="1" placeholder="7800000" required>
+          <small class="error-msg" id="errPrice"></small>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" id="cancelModal">Cancel</button>
+          <button type="submit" class="btn btn-navy" id="saveListingBtn">Save Listing</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="../Assets/api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
