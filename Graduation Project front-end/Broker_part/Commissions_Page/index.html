@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AqarLens - Commissions</title>
+  <link rel="stylesheet" href="../Assets/common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div>
+        <a href="../Broker_DashBoard_Page/index.html" class="logo-box">
+          <img src="../Assets/logo.jpg" alt="AqarLens" class="logo-img">
+        </a>
+        <nav class="nav-menu">
+          <a href="../Broker_DashBoard_Page/index.html" class="nav-link">Dashboard</a>
+          <a href="../Clients_requests_Page/index.html" class="nav-link">Clients' Requests</a>
+          <a href="../CLient_Chat_Page/index.html" class="nav-link">Clients' Chat</a>
+          <a href="../Borker_Listings_Page/index.html" class="nav-link">Listings</a>
+          <a href="../Commissions_Page/index.html" class="nav-link active">Commissions</a>
+        </nav>
+      </div>
+      <div class="sidebar-bottom">
+        <img src="../Assets/skyline.png" alt="Smarter Decisions. Greater Returns." class="skyline-img">
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <h1 class="page-title">Commissions &amp; earnings</h1>
+      <p id="pageError" class="page-error hidden"></p>
+
+      <section class="stats-grid">
+        <div class="stat-card">
+          <p class="stat-label">Estimated commission</p>
+          <p class="stat-value" id="estimatedComm">0 EGP</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Paid commission</p>
+          <p class="stat-value" id="paidComm">0 EGP</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Pending commission</p>
+          <p class="stat-value" id="pendingComm">0 EGP</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Closed deals</p>
+          <p class="stat-value" id="closedDeals">0</p>
+        </div>
+      </section>
+
+      <section class="middle-grid">
+        <div class="card">
+          <h2 class="card-title">Monthly commission (thousand EGP)</h2>
+          <div class="chart-bars" id="greenChart"></div>
+        </div>
+
+        <div class="card report-card">
+          <h2 class="card-title">Monthly report preview</h2>
+          <div class="report-rows">
+            <div class="detail-row"><span>Period</span><strong id="repPeriod">-</strong></div>
+            <div class="detail-row"><span>Deals closed</span><strong id="repDeals">0</strong></div>
+            <div class="detail-row"><span>Total deal value</span><strong id="repValue">0 EGP</strong></div>
+            <div class="detail-row"><span>Avg commission rate</span><strong id="repRate">0%</strong></div>
+            <div class="detail-row"><span>Commission</span><strong id="repComm">0 EGP</strong></div>
+          </div>
+          <button type="button" class="btn btn-navy export-btn" id="btnExportMonthly">Export Monthly Report</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Property / Client</th>
+                <th>Deal value</th>
+                <th>Rate</th>
+                <th>Commission</th>
+                <th>Payment</th>
+              </tr>
+            </thead>
+            <tbody id="commissionsBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="../Assets/api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
