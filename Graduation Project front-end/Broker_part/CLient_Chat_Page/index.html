@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AqarLens - Clients' Chat</title>
+  <link rel="stylesheet" href="../Assets/common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div>
+        <a href="../Broker_DashBoard_Page/index.html" class="logo-box">
+          <img src="../Assets/logo.jpg" alt="AqarLens" class="logo-img">
+        </a>
+        <nav class="nav-menu">
+          <a href="../Broker_DashBoard_Page/index.html" class="nav-link">Dashboard</a>
+          <a href="../Clients_requests_Page/index.html" class="nav-link">Clients' Requests</a>
+          <a href="../CLient_Chat_Page/index.html" class="nav-link active">Clients' Chat</a>
+          <a href="../Borker_Listings_Page/index.html" class="nav-link">Listings</a>
+          <a href="../Commissions_Page/index.html" class="nav-link">Commissions</a>
+        </nav>
+      </div>
+      <div class="sidebar-bottom">
+        <img src="../Assets/skyline.png" alt="Smarter Decisions. Greater Returns." class="skyline-img">
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <p id="pageError" class="page-error hidden"></p>
+      <div class="chat-wrapper">
+        <section class="card conversations-panel">
+          <h2 class="card-title">Conversations</h2>
+          <input type="text" id="chatSearch" class="input chat-search" maxlength="50" placeholder="Search conversations">
+          <div id="conversationList" class="conversation-list"></div>
+        </section>
+
+        <section class="card chat-panel">
+          <div class="chat-header" id="chatHeader">
+            <div class="avatar" id="activeAvatar">OH</div>
+            <div>
+              <h2 id="activeName">Omar Hassan</h2>
+              <p id="activeSubtitle">Buying Apartment, New Cairo 6M EGP</p>
+            </div>
+          </div>
+
+          <div class="messages-area" id="messagesArea"></div>
+
+          <div class="composer-wrap">
+            <div id="fileChip" class="file-chip hidden">
+              <span id="fileName"></span>
+              <button type="button" id="removeFileBtn" class="chip-close">&times;</button>
+            </div>
+            <form class="chat-composer" id="chatForm" novalidate>
+              <input type="file" id="fileInput" class="hidden" accept=".pdf,.png,.jpg,.jpeg">
+              <button type="button" class="attach-btn" id="attachBtn" title="Attach PDF, JPG, or PNG">+</button>
+              <input type="text" id="messageInput" class="input message-input" maxlength="500" placeholder="Type your message">
+              <span class="char-count" id="charCount">0/500</span>
+              <button type="submit" class="btn btn-gold send-btn" id="sendBtn">Send</button>
+            </form>
+            <small class="error-msg chat-error" id="chatError"></small>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="../Assets/api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
