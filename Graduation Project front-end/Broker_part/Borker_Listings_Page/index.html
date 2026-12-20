@@ -1,1 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AqarLens - Listings</title>
+  <link rel="stylesheet" href="../Assets/common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div>
+        <a href="../Broker_DashBoard_Page/index.html" class="logo-box">
+          <img src="../Assets/logo.jpg" alt="AqarLens" class="logo-img">
+        </a>
+        <nav class="nav-menu">
+          <a href="../Broker_DashBoard_Page/index.html" class="nav-link">Dashboard</a>
+          <a href="../Clients_requests_Page/index.html" class="nav-link">Clients' Requests</a>
+          <a href="../CLient_Chat_Page/index.html" class="nav-link">Clients' Chat</a>
+          <a href="../Borker_Listings_Page/index.html" class="nav-link active">Listings</a>
+          <a href="../Commissions_Page/index.html" class="nav-link">Commissions</a>
+        </nav>
+      </div>
+      <div class="sidebar-bottom">
+        <img src="../Assets/skyline.png" alt="Smarter Decisions. Greater Returns." class="skyline-img">
+      </div>
+    </aside>
 
+    <main class="main-content">
+      <div class="page-head">
+        <h1 class="page-title">Listings</h1>
+        <button type="button" class="btn btn-navy" id="btnAddListing">Add New Listing</button>
+      </div>
+      <p id="pageError" class="page-error hidden"></p>
+
+      <div class="toolbar card">
+        <input type="text" id="searchInput" class="input search-input" maxlength="60" placeholder="Search Listings">
+        <select id="typeFilter" class="select">
+          <option value="All">Type: All</option>
+          <option value="Apartment">Apartment</option>
+          <option value="Villa">Villa</option>
+          <option value="Chalet">Chalet</option>
+          <option value="Office">Office</option>
+        </select>
+        <select id="statusFilter" class="select">
+          <option value="All">Status: All</option>
+          <option value="Published">Published</option>
+          <option value="In Review">In Review</option>
+          <option value="Sold">Sold</option>
+          <option value="Rejected">Rejected</option>
+        </select>
+        <select id="locationFilter" class="select">
+          <option value="All">Location: All</option>
+        </select>
+      </div>
+
+      <div class="card">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Property</th>
+                <th>Location</th>
+                <th>Price</th>
+                <th>Type</th>
+                <th>Owner</th>
+                <th>Listed</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="listingsBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-overlay hidden" id="formModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="formModalTitle">Add New Listing</h2>
+        <button type="button" class="close-btn" id="closeFormModal">&times;</button>
+      </div>
+      <form id="listingForm" novalidate>
+        <p id="formGeneralError" class="page-error hidden"></p>
+        <input type="hidden" id="editId">
+        <div class="form-group">
+          <label for="propInput">Property</label>
+          <input type="text" id="propInput" class="input" maxlength="80" required>
+          <small class="error-msg" id="errProp"></small>
+        </div>
+        <div class="form-group">
+          <label for="locInput">Location</label>
+          <input type="text" id="locInput" class="input" maxlength="60" required>
+          <small class="error-msg" id="errLoc"></small>
+        </div>
+        <div class="form-group">
+          <label for="priceInput">Price (EGP)</label>
+          <input type="number" id="priceInput" class="input" min="10000" max="1000000000" step="1" required>
+          <small class="error-msg" id="errPrice"></small>
+        </div>
+        <div class="form-group">
+          <label for="typeInput">Type</label>
+          <select id="typeInput" class="select" required>
+            <option value="Apartment">Apartment</option>
+            <option value="Villa">Villa</option>
+            <option value="Chalet">Chalet</option>
+            <option value="Office">Office</option>
+          </select>
+          <small class="error-msg" id="errType"></small>
+        </div>
+        <div class="form-group">
+          <label for="ownerInput">Owner</label>
+          <input type="text" id="ownerInput" class="input" maxlength="60" required>
+          <small class="error-msg" id="errOwner"></small>
+        </div>
+        <div class="form-group">
+          <label for="statusInput">Status</label>
+          <select id="statusInput" class="select" required>
+            <option value="In Review">In Review</option>
+            <option value="Published">Published</option>
+            <option value="Sold">Sold</option>
+            <option value="Rejected">Rejected</option>
+          </select>
+          <small class="error-msg" id="errStatus"></small>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" id="cancelFormModal">Cancel</button>
+          <button type="submit" class="btn btn-navy" id="saveListingBtn">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-overlay hidden" id="detailsModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2>Listing Details</h2>
+        <button type="button" class="close-btn" id="closeDetailsModal">&times;</button>
+      </div>
+      <div id="detailsContent"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-navy" id="okDetailsModal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../Assets/api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

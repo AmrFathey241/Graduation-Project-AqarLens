@@ -1,0 +1,31 @@
+.page-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.page-head .page-title {
+  margin-bottom: 0;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+  padding: 14px 18px;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 190px;
+}
+
+.actions-cell {
+  display: flex;
+  gap: 6px;
+}
